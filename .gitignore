@@ -1,0 +1,16 @@
+### Maven ###
+target/
+out/
+
+### VS Code ###
+.vscode/
+
+### Compiled class files ###
+*.class
+
+### Logs ###
+*.log
+
+### OS ###
+.DS_Store
+Thumbs.db
